@@ -6,6 +6,9 @@
 
 # Recent blog posts
 <!-- KOLLITSCH:START -->
+- [2026-12-22] **[Pantone is not a HEX code](https://kollitsch.dev/blog/2026/pantone-is-not-a-hex-code/)**
+
+  Use Pantone&#39;s 2027 Aqua Splash to explore why a physical colour needs an sRGB approximation, how HEX and OKLCH describe it, and what changes on screen.
 - [2026-11-26] **[Setting up Myna dictation on Ubuntu with i3](https://kollitsch.dev/blog/2026/setting-up-myna-dictation-on-ubuntu-with-i3/)**
 
   Myna&#39;s setup fails under i3 because no polkit authentication agent is running. Here is why, and how to fix it, including a keyboard shortcut for dictation.
@@ -32,10 +35,7 @@
   Interesting links around the web, from web development to fun stuff.
 - [2026-07-25] **[Keeping an old iMac useful](https://kollitsch.dev/blog/2026/keeping-an-old-imac-useful/)**
 
-  I revived a dead-fan 2012 iMac with Xubuntu 22.04, the 5.15 GA kernel, legacy NVIDIA drivers, and H.264-only video playback for a stable, cool media machine.
-- [2026-05-26] **[Keeping &lt;code&gt;engines.node&lt;/code&gt; aligned with the Node release schedule](https://kollitsch.dev/blog/2026/keep-package-aligned-with-nodejs-releases/)**
-
-  A script to automatically update `package.json` with the supported Node.js versions based on the official release schedule.<!-- KOLLITSCH:END -->
+  I revived a dead-fan 2012 iMac with Xubuntu 22.04, the 5.15 GA kernel, legacy NVIDIA drivers, and H.264-only video playback for a stable, cool media machine.<!-- KOLLITSCH:END -->
 
 ## BooKa
 
