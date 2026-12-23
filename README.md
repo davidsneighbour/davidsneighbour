@@ -6,6 +6,9 @@
 
 # Recent blog posts
 <!-- KOLLITSCH:START -->
+- [2026-12-23] **[The first release of an npm package, without the manual publish](https://kollitsch.dev/blog/2026/first-release-of-an-npm-package-with-staged-publishing/)**
+
+  Use npm staged publishing to create a new package, connect a trusted publisher, and let GitHub Actions publish the first real version without a token.
 - [2026-12-22] **[Pantone is not a HEX code](https://kollitsch.dev/blog/2026/pantone-is-not-a-hex-code/)**
 
   Use Pantone&#39;s 2027 Aqua Splash to explore why a physical colour needs an sRGB approximation, how HEX and OKLCH describe it, and what changes on screen.
@@ -32,10 +35,7 @@
   Use git check-ignore to find the exact ignore file, line number, and pattern when Git unexpectedly ignores a file or directory.
 - [2026-07-26] **[Kurzschnitte II - These Cuts Go to Eleven](https://kollitsch.dev/blog/2026/kurzschnitte-ii-11/)**
 
-  Interesting links around the web, from web development to fun stuff.
-- [2026-07-25] **[Keeping an old iMac useful](https://kollitsch.dev/blog/2026/keeping-an-old-imac-useful/)**
-
-  I revived a dead-fan 2012 iMac with Xubuntu 22.04, the 5.15 GA kernel, legacy NVIDIA drivers, and H.264-only video playback for a stable, cool media machine.<!-- KOLLITSCH:END -->
+  Interesting links around the web, from web development to fun stuff.<!-- KOLLITSCH:END -->
 
 ## BooKa
 
