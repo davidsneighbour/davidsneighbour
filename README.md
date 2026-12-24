@@ -6,6 +6,15 @@
 
 # Recent blog posts
 <!-- KOLLITSCH:START -->
+- [2026-12-23] **[Cut a corner for a status badge with CSS](https://kollitsch.dev/blog/2026/css-corner-icons/)**
+
+  Shape a CSS card border with border-shape, then compare five ways to fit a check badge into its corner, from a simple overlap to a semicircular cut-out.
+- [2026-12-23] **[Keep emojis upright in italic blockquotes](https://kollitsch.dev/blog/2026/non-italic-emojis-in-blockquotes/)**
+
+  Emojis in italic blockquotes lean over because the browser fakes an italic for them. One line of CSS, font-synthesis-style, keeps them upright.
+- [2026-12-23] **[A tab navigation with CSS and a little JavaScript](https://kollitsch.dev/blog/2026/sliding-tab-navigation/)**
+
+  Build a tab navigation whose active tab slides to the selected item, with CSS transitions, a spring-like easing curve, and a playground to change it.
 - [2026-12-23] **[The first release of an npm package, without the manual publish](https://kollitsch.dev/blog/2026/first-release-of-an-npm-package-with-staged-publishing/)**
 
   Use npm staged publishing to create a new package, connect a trusted publisher, and let GitHub Actions publish the first real version without a token.
@@ -26,16 +35,7 @@
   Run git status -- . to show only changes in the current directory and below, and add a global statuss alias to make the scoped version a short command.
 - [2026-09-17] **[Enpass 6.12 on Linux: fixing the X11 installation](https://kollitsch.dev/blog/2026/enpass-612-on-linux-fixing-the-x11-installation/)**
 
-  Enpass 6.12 stops starting on X11 after a normal apt upgrade. Switch to the X11 APT repository to fix it, correcting an error in Enpass&#39;s own docs.
-- [2026-07-28] **[Stop tracking files ignored by &lt;code&gt;.gitignore&lt;/code&gt;](https://kollitsch.dev/blog/2026/stop-tracking-files-ignored-by-gitignore/)**
-
-  Find files that Git still tracks despite matching .gitignore rules, then remove them from the index without deleting the local copies.
-- [2026-07-27] **[Why is Git ignoring this file?](https://kollitsch.dev/blog/2026/find-out-which-gitignore-rule-is-ignoring-a-file/)**
-
-  Use git check-ignore to find the exact ignore file, line number, and pattern when Git unexpectedly ignores a file or directory.
-- [2026-07-26] **[Kurzschnitte II - These Cuts Go to Eleven](https://kollitsch.dev/blog/2026/kurzschnitte-ii-11/)**
-
-  Interesting links around the web, from web development to fun stuff.<!-- KOLLITSCH:END -->
+  Enpass 6.12 stops starting on X11 after a normal apt upgrade. Switch to the X11 APT repository to fix it, correcting an error in Enpass&#39;s own docs.<!-- KOLLITSCH:END -->
 
 ## BooKa
 
