@@ -6,6 +6,9 @@
 
 # Recent blog posts
 <!-- KOLLITSCH:START -->
+- [2026-12-31] **[A deep dive into some recent Ubuntu boot issues](https://kollitsch.dev/blog/2026/a-deep-dive-into-some-recent-ubuntu-boot-issues/)**
+
+  An Ubuntu kernel update stopped my workstation from booting. How I disabled kernel crash dumps, restored normal startup, and kept a fallback kernel.
 - [2026-12-23] **[Cut a corner for a status badge with CSS](https://kollitsch.dev/blog/2026/css-corner-icons/)**
 
   Shape a CSS card border with border-shape, then compare five ways to fit a check badge into its corner, from a simple overlap to a semicircular cut-out.
@@ -32,10 +35,7 @@
   Why I kept one project-specific AI contribution policy, what changed after comparing it with ai-policy.dev, and why responsibility still belongs to a person.
 - [2026-09-30] **[Lab Notes: Limit Git status to the current directory](https://kollitsch.dev/blog/2026/lab-notes-limit-git-status-to-the-current-directory/)**
 
-  Run git status -- . to show only changes in the current directory and below, and add a global statuss alias to make the scoped version a short command.
-- [2026-09-17] **[Enpass 6.12 on Linux: fixing the X11 installation](https://kollitsch.dev/blog/2026/enpass-612-on-linux-fixing-the-x11-installation/)**
-
-  Enpass 6.12 stops starting on X11 after a normal apt upgrade. Switch to the X11 APT repository to fix it, correcting an error in Enpass&#39;s own docs.<!-- KOLLITSCH:END -->
+  Run git status -- . to show only changes in the current directory and below, and add a global statuss alias to make the scoped version a short command.<!-- KOLLITSCH:END -->
 
 ## BooKa
 
