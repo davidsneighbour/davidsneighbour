@@ -6,6 +6,9 @@
 
 # Recent blog posts
 <!-- KOLLITSCH:START -->
+- [2026-12-31] **[Discord notifications for GitHub Actions in many repositories](https://kollitsch.dev/blog/2026/discord-notifications-for-github-actions/)**
+
+  Send GitHub Actions results from many repositories to one Discord channel, with one shared action, one stored webhook URL, and no leaked secrets.
 - [2026-12-31] **[A deep dive into some recent Ubuntu boot issues](https://kollitsch.dev/blog/2026/a-deep-dive-into-some-recent-ubuntu-boot-issues/)**
 
   An Ubuntu kernel update stopped my workstation from booting. How I disabled kernel crash dumps, restored normal startup, and kept a fallback kernel.
@@ -32,10 +35,7 @@
   Remove APT&#39;s unsupported i386 architecture notices by restricting individual repositories to amd64 while retaining 32-bit support for Steam and Wine.
 - [2026-11-14] **[AI submits it. You still own it.](https://kollitsch.dev/blog/2026/ai-submits-it-you-still-own-it/)**
 
-  Why I kept one project-specific AI contribution policy, what changed after comparing it with ai-policy.dev, and why responsibility still belongs to a person.
-- [2026-09-30] **[Lab Notes: Limit Git status to the current directory](https://kollitsch.dev/blog/2026/lab-notes-limit-git-status-to-the-current-directory/)**
-
-  Run git status -- . to show only changes in the current directory and below, and add a global statuss alias to make the scoped version a short command.<!-- KOLLITSCH:END -->
+  Why I kept one project-specific AI contribution policy, what changed after comparing it with ai-policy.dev, and why responsibility still belongs to a person.<!-- KOLLITSCH:END -->
 
 ## BooKa
 
