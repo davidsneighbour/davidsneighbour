@@ -6,6 +6,12 @@
 
 # Recent blog posts
 <!-- KOLLITSCH:START -->
+- [2027-01-02] **[Fixing a missing GSettings enum during Ubuntu APT upgrades](https://kollitsch.dev/blog/2027/fixing-a-missing-gsettings-enum-during-ubuntu-apt-upgrades/)**
+
+  APT kept reporting an undefined GSettings enum in Font Viewer&#39;s schema. How I traced it to a packaging bug, fixed it, and where the real fix landed.
+- [2027-01-01] **[Drawing Chladni figures with JavaScript](https://kollitsch.dev/blog/2027/interactive-chladni-figures/)**
+
+  Explore the nodal patterns of standing waves on a square plate: change the mode numbers, probe coordinates, and read the JavaScript that draws them on a canvas.
 - [2026-12-31] **[Discord notifications for GitHub Actions in many repositories](https://kollitsch.dev/blog/2026/discord-notifications-for-github-actions/)**
 
   Send GitHub Actions results from many repositories to one Discord channel, with one shared action, one stored webhook URL, and no leaked secrets.
@@ -29,13 +35,7 @@
   Use Pantone&#39;s 2027 Aqua Splash to explore why a physical colour needs an sRGB approximation, how HEX and OKLCH describe it, and what changes on screen.
 - [2026-11-26] **[Setting up Myna dictation on Ubuntu with i3](https://kollitsch.dev/blog/2026/setting-up-myna-dictation-on-ubuntu-with-i3/)**
 
-  Myna&#39;s setup fails under i3 because no polkit authentication agent is running. Here is why, and how to fix it, including a keyboard shortcut for dictation.
-- [2026-11-26] **[Fixing APT&#39;s i386 architecture notices without disabling multiarch](https://kollitsch.dev/blog/2026/fixing-apt-i386-architecture-notices/)**
-
-  Remove APT&#39;s unsupported i386 architecture notices by restricting individual repositories to amd64 while retaining 32-bit support for Steam and Wine.
-- [2026-11-14] **[AI submits it. You still own it.](https://kollitsch.dev/blog/2026/ai-submits-it-you-still-own-it/)**
-
-  Why I kept one project-specific AI contribution policy, what changed after comparing it with ai-policy.dev, and why responsibility still belongs to a person.<!-- KOLLITSCH:END -->
+  Myna&#39;s setup fails under i3 because no polkit authentication agent is running. Here is why, and how to fix it, including a keyboard shortcut for dictation.<!-- KOLLITSCH:END -->
 
 ## BooKa
 
